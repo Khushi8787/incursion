@@ -1,0 +1,9 @@
+{
+  "name": "bharat-trust-log-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexora Bharat Trust Log local hackathon demo",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
